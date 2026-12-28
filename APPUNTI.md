@@ -10,11 +10,18 @@ Da leggere prima di lavorare.
 - Si gioca e si prova sul telefono, nel browser.
 - Un solo stile di modelli: non mescolare roba di autori diversi.
 
+- Isola piccola e raccolta, senza montagna. Pochi animali. Conta la cura, non la quantità.
+- Il terreno deve avere senso geologico: ogni forma ha una causa (vedi i commenti in `terreno.js`).
+- I movimenti devono essere naturali. La prima corsa sembrava "L'attacco dei giganti": da evitare.
+- Idea piaciuta: le parti cambiabili del personaggio (vestiti, attrezzi).
+
 ## Regole tecniche
 - Nessun modello copiato da The Sims.
 - Vento, erba e foglie si muovono nella scheda grafica, non con la fisica.
 - Se il telefono scende sotto i 38 fotogrammi, la scena si alleggerisce da sola.
-- Ogni modifica a `vita.js` va controllata con `prova-vita.mjs`: nessuna specie deve estinguersi.
+- Ogni modifica a `vita.js` va controllata con `prova-vita.mjs`: nessuna specie deve estinguersi. Con pochi animali c'è una rete di sicurezza: gli ultimi due di una specie non muoiono di fame e lasciano sempre un figlio.
+- Il passo usa gli angoli misurati di anca, ginocchio e caviglia; la velocità segue la falcata, così i piedi non pattinano.
+- La prima versione girava a 50-60 fps sul telefono di prova: la seconda va riprovata.
 
 ## Ancora da fare
 - Interazioni con gli oggetti, bisogni del naufrago, salvataggio, suoni.
