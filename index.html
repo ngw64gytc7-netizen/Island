@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>L'isola</title>
+<meta name="claude:search" content="Prova giocabile di un'isola tropicale in 3D vista alle spalle del naufrago, luminosa e colorata: spiaggia, mare trasparente, palme mosse dal vento, laghetto e montagna. Si cammina con una levetta e si nuota. Maialini, varani, granchi, gabbiani e pesci mangiano, nascono e muoiono da soli.">
+<style>
+:root{color-scheme:light;--ink:#0d3b45;--car:rgba(255,255,255,.88)}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}
+body{background:#8fdcec;color:var(--ink);font:600 16px/1.3 "Nunito",ui-rounded,system-ui,sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+[hidden]{display:none!important}#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer}button:focus-visible{outline:3px solid #ff8a3c;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+#carica{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(#4cb8ea,#bdeef0 55%,#fff1cf);font-size:20px;padding:24px;text-align:center;z-index:9}
+#lev{position:fixed;left:26px;bottom:34px;width:112px;height:112px;border-radius:50%;border:3px solid rgba(255,255,255,.75);background:rgba(255,255,255,.20);pointer-events:none;display:grid;place-items:center}#man{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.92)}
+#su{position:fixed;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}#su>*{pointer-events:auto}#fps{background:var(--car);border-radius:14px;padding:4px 11px;font-size:14px;font-variant-numeric:tabular-nums}
+#bv{background:var(--car);border-radius:22px;min-height:44px;padding:0 18px}
+.cr{position:fixed;background:var(--car);border-radius:20px;padding:14px 16px}
+#vita{top:68px;left:14px;width:min(340px,calc(100% - 28px))}#lista div{display:grid;grid-template-columns:44px 84px 1fr;align-items:center;gap:8px;min-height:36px}#lista b{font-size:22px;font-weight:800}#lista svg{width:100%;height:28px}#gio{margin:8px 0 10px;font-size:15px}.ve{display:flex;gap:6px}.ve button{flex:1;min-height:44px;border-radius:14px;background:rgba(13,59,69,.09)}.ve button[aria-pressed=true]{background:var(--ink);color:#fff}
+#sch{right:14px;bottom:34px;width:196px}#sn{font-size:19px;font-weight:800}#sd{font-size:14px;margin:2px 0 8px;min-height:2.5em}#sch i{display:block;height:9px;border-radius:5px;background:rgba(13,59,69,.14);overflow:hidden}#se{display:block;height:100%}#sch small{font-size:13px}
+#av{position:fixed;left:50%;top:70px;transform:translate(-50%,-150px);transition:transform .35s;background:var(--car);border-radius:18px;padding:10px 16px;width:max-content;max-width:calc(100% - 28px);text-align:center;pointer-events:none}#av.su{transform:translate(-50%,0)}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap" media="print" onload="this.media='all'">
+</head><body><canvas id="c" aria-label="Isola tropicale in 3D"></canvas>
+<div id="su"><button id="bv" aria-expanded="false">Vita dell'isola</button><span id="fps">…</span></div>
+<section id="vita" class="cr" hidden><div id="lista"></div><p id="gio"></p><div class="ve" role="group" aria-label="Velocità del tempo"><button data-v="1" aria-pressed="true">Normale</button><button data-v="10" aria-pressed="false">10 volte</button><button data-v="60" aria-pressed="false">60 volte</button></div></section>
+<section id="sch" class="cr" hidden><div id="sn"></div><div id="sd"></div><i><b id="se"></b></i><small>Energia</small></section>
+<div id="lev"><div id="man"></div></div><div id="av" role="status"></div><div id="carica">Arrivo sull'isola…</div>
+<script type="module" src="isola.js"></script></body></html>
