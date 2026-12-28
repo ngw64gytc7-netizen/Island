@@ -20,8 +20,11 @@ Da leggere prima di lavorare.
 - Vento, erba e foglie si muovono nella scheda grafica, non con la fisica.
 - Se il telefono scende sotto i 38 fotogrammi, la scena si alleggerisce da sola.
 - Ogni modifica a `vita.js` va controllata con `prova-vita.mjs`: nessuna specie deve estinguersi. Con pochi animali c'è una rete di sicurezza: gli ultimi due di una specie non muoiono di fame e lasciano sempre un figlio.
-- Il passo usa gli angoli misurati di anca, ginocchio e caviglia; la velocità segue la falcata, così i piedi non pattinano.
-- La prima versione girava a 50-60 fps sul telefono di prova: la seconda va riprovata.
+- I movimenti sono registrati da un animatore (Quaternius) e mescolati in base alla velocità; la falcata è misurata, così i piedi non pattinano, e ogni piede segue il terreno.
+- Niente buchi tondi negli oggetti davanti al personaggio: svanisce tutto l'oggetto.
+- La seconda versione girava a 30 fps sul telefono. Erba, terreno e ombre ora si disegnano a zone.
+- La prima versione girava a 50-60 fps sul telefono di prova: la terza va riprovata.
 
 ## Ancora da fare
 - Interazioni con gli oggetti, bisogni del naufrago, salvataggio, suoni.
+- Più isole: una per file, se ne carica una sola alla volta.
